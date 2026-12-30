@@ -1,14 +1,14 @@
 Package: airplay-mirror
-Version: 0.3.0
+Version: 0.4.0
 Architecture: amd64
 Maintainer: Jocelyn Lemoine <jocelyn.lemoine@laposte.net>
 Installed-Size: 418
 Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.9.10), libjavascriptcoregtk-4.1-0, libpipewire-0.3-0t64 (>= 0.3.1), libplist-2.0-4 (>= 2.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwebkit2gtk-4.1-0 (>= 2.39.90), libx264-165 (>= 2:0.165.3222+gitb35605ac), pulseaudio-utils
-Filename: pool/main/a/airplay-mirror/airplay-mirror_0.3.0_amd64.deb
-Size: 220870
-MD5sum: ca9a235f22444885a1a1fe0101144f8b
-SHA1: 1288b48d8df3e62a626a24887728beb047a3d30e
-SHA256: 014b077eb3b097c82a228fc14d1c4ad119219d14fa96498ca0a3fcc96f6de9f0
+Filename: pool/main/a/airplay-mirror/airplay-mirror_0.4.0_amd64.deb
+Size: 220404
+MD5sum: b5f659127639ecd6190af3e0147e15cf
+SHA1: c78e86328cabbfbd67dcc62a044e8b0d9aecd5ed
+SHA256: 8c1f243d49ca2f36c5b1bbb489eb368bcfe5e741c74f62d4c6818af18beb55fa
 Section: net
 Priority: optional
 Homepage: https://github.com/jclnlmn/airplay-mirror
