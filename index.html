@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirPlay Mirror &mdash; apt repository</title>
+<meta name="description" content="APT repository for airplay-mirror, a native, dependency-light AirPlay screen-mirroring sender for Linux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2311141c'/%3E%3Cg fill='none' stroke='%236ee7b7' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4.5' y='6' width='15' height='9.5' rx='1.5'/%3E%3Cpath d='M9.5 19.5h5'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-elevated: #12151c;
+    --border: #232733;
+    --text: #e8eaed;
+    --text-dim: #9aa1b1;
+    --accent: #6ee7b7;
+    --accent-dim: #2d6a53;
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    background-image:
+      radial-gradient(circle at 18% -10%, rgba(110, 231, 183, 0.12), transparent 45%),
+      radial-gradient(circle at 85% 0%, rgba(110, 160, 231, 0.08), transparent 40%);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+  }
+  header.hero {
+    padding: 72px 0 40px;
+    text-align: center;
+  }
+  .icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #1a2030, #11141c);
+    border: 1px solid var(--border);
+  }
+  .icon svg { width: 28px; height: 28px; color: var(--accent); }
+  h1 {
+    font-size: 2.1rem;
+    font-weight: 650;
+    margin: 0 0 10px;
+    letter-spacing: -0.02em;
+  }
+  .tagline {
+    color: var(--text-dim);
+    font-size: 1.05rem;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .badges {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 22px;
+  }
+  .badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-dim);
+    letter-spacing: 0.01em;
+  }
+  .badge.accent {
+    color: var(--accent);
+    border-color: var(--accent-dim);
+    background: rgba(110, 231, 183, 0.08);
+  }
+  section {
+    margin-top: 44px;
+  }
+  h2 {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-dim);
+    margin: 0 0 14px;
+  }
+  .card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .code-block {
+    position: relative;
+  }
+  .code-block pre {
+    margin: 0;
+    padding: 20px 56px 20px 20px;
+    overflow-x: auto;
+    font-family: var(--mono);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: #d6dbe5;
+  }
+  .code-block .c-cmt { color: #6b7280; }
+  .code-block .c-var { color: var(--accent); }
+  .copy-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: #1b1f29;
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    border-radius: 7px;
+    padding: 6px 9px;
+    font-size: 0.72rem;
+    font-family: var(--sans);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .copy-btn:hover { color: var(--text); border-color: #38404f; }
+  .copy-btn.copied { color: var(--accent); border-color: var(--accent-dim); }
+  .features {
+    list-style: none;
+    margin: 0;
+    padding: 2px 0 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+  }
+  .features li {
+    font-size: 0.92rem;
+    color: var(--text-dim);
+    padding-left: 22px;
+    position: relative;
+  }
+  .features li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 7px;
+    width: 8px; height: 8px;
+    border-radius: 2px;
+    background: var(--accent-dim);
+  }
+  .features strong { color: var(--text); font-weight: 600; }
+  .version-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .version-row .v {
+    font-family: var(--mono);
+    font-size: 0.95rem;
+  }
+  .version-row .v .num { color: var(--accent); font-weight: 600; }
+  .btn-ghost {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    padding: 7px 14px;
+    border-radius: 8px;
+    transition: border-color 0.15s ease, background 0.15s ease;
+    white-space: nowrap;
+  }
+  .btn-ghost:hover { border-color: var(--accent-dim); background: rgba(110, 231, 183, 0.06); }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.82rem;
+    color: var(--text-dim);
+  }
+  footer a { color: var(--text-dim); }
+  footer a:hover { color: var(--text); }
+  @media (max-width: 520px) {
+    header.hero { padding: 48px 0 32px; }
+    h1 { font-size: 1.7rem; }
+    .features { grid-template-columns: 1fr; }
+    .code-block pre { font-size: 0.78rem; padding-right: 20px; padding-bottom: 56px; }
+    .copy-btn { top: auto; bottom: 14px; right: 14px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="4" width="19" height="13" rx="2"/>
+          <path d="M8 21h8"/>
+          <path d="M12 17v4"/>
+          <path d="M9.5 10.5a3.5 3.5 0 0 1 5 0" opacity="0.55"/>
+          <path d="M8 9a5.5 5.5 0 0 1 8 0" opacity="0.3"/>
+        </svg>
+      </div>
+      <h1>AirPlay Mirror</h1>
+      <p class="tagline">Native, dependency-light AirPlay screen mirroring for Linux. No Python, no GStreamer pipelines, no OBS Studio at runtime.</p>
+      <div class="badges">
+        <span class="badge accent">● v0.4.0</span>
+        <span class="badge">amd64</span>
+        <span class="badge">AirPlay v1 + v2</span>
+        <span class="badge">GPL-licensed</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Install</h2>
+      <div class="card code-block">
+        <pre id="install-cmd"><span class="c-cmt"># add the signing key and repo</span>
+curl -fsSL https://jclnlmn.github.io/airplay-mirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/airplay-mirror.gpg
+echo <span class="c-var">"deb [signed-by=/usr/share/keyrings/airplay-mirror.gpg] https://jclnlmn.github.io/airplay-mirror-apt stable main"</span> | sudo tee /etc/apt/sources.list.d/airplay-mirror.list
+
+<span class="c-cmt"># install</span>
+sudo apt update
+sudo apt install airplay-mirror</pre>
+        <button class="copy-btn" id="copy-btn" onclick="copyInstall()">Copy</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>What you get</h2>
+      <div class="card" style="padding: 20px;">
+        <ul class="features">
+          <li><strong>Zero runtime deps</strong> beyond libc &mdash; PipeWire, libx264, libssl direct</li>
+          <li><strong>Real HAP pairing</strong> &mdash; PIN-based and transient AirPlay 2</li>
+          <li><strong>Native screen capture</strong> via xdg-desktop-portal, cursor included</li>
+          <li><strong>Picker window</strong> to choose a receiver when more than one is found</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Already installed?</h2>
+      <div class="card version-row">
+        <span class="v">latest available: <span class="num">0.4.0</span></span>
+        <a class="btn-ghost" href="https://github.com/jclnlmn/airplay-mirror-apt" target="_blank" rel="noopener">Browse packages &rarr;</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>Signed with this repo's own GPG key (<a href="pubkey.asc">pubkey.asc</a>).</span>
+      <a href="https://github.com/jclnlmn/airplay-mirror-apt" target="_blank" rel="noopener">github.com/jclnlmn/airplay-mirror-apt</a>
+    </footer>
+  </div>
+
+<script>
+function copyInstall() {
+  var text = "curl -fsSL https://jclnlmn.github.io/airplay-mirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/airplay-mirror.gpg\n" +
+    "echo \"deb [signed-by=/usr/share/keyrings/airplay-mirror.gpg] https://jclnlmn.github.io/airplay-mirror-apt stable main\" | sudo tee /etc/apt/sources.list.d/airplay-mirror.list\n" +
+    "sudo apt update\n" +
+    "sudo apt install airplay-mirror";
+  navigator.clipboard.writeText(text).then(function () {
+    var btn = document.getElementById("copy-btn");
+    var original = btn.textContent;
+    btn.textContent = "Copied!";
+    btn.classList.add("copied");
+    setTimeout(function () {
+      btn.textContent = original;
+      btn.classList.remove("copied");
+    }, 1800);
+  });
+}
+</script>
+</body>
+</html>
