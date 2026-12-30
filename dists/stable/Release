@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 30 Dec 2026 12:09:48 +0000
+Date: Wed, 30 Dec 2026 12:52:55 +0000
 Label: airplay-mirror
 Origin: airplay-mirror
 Suite: stable
 MD5Sum:
- dd620e4b831c3e66460d23105fe3e5a8              152 Release
- b5978cb8053dd8679a4c554066379c31             1347 main/binary-amd64/Packages
- 887b1132abac0b18973d283cfd7150be              829 main/binary-amd64/Packages.gz
+ 327ea6fbc5897cd68672088a552dc16f              152 Release
+ 715aa220e249ade6f9d4e9539b304638             1347 main/binary-amd64/Packages
+ f3b93b47c6357fa65b5923f781334308              829 main/binary-amd64/Packages.gz
 SHA1:
- 6976268fd9a32b3a5a8a9b351e5297d0175815b0              152 Release
- 713ca7b3dff6e6297bdd0c262e523c2a2906c35d             1347 main/binary-amd64/Packages
- 7760ebeaccfe49f4bbd0e9a225de2fe95213ff1b              829 main/binary-amd64/Packages.gz
+ e39cec72a06e1ada25608f8fbe5acd22dee056e3              152 Release
+ 52803caf0ca9fe443ca9ef64c0dab8545ba1441b             1347 main/binary-amd64/Packages
+ 6141440fe270222a9523074a3e28271f5aeba44d              829 main/binary-amd64/Packages.gz
 SHA256:
- 88caa0a3a4b142fa685bc7c8210a17de790aaf7957c4a0b74c2daaa06200f664              152 Release
- ca9a721af922577215a0fb8096cdd7072ba64e26a2075bd9fc9e5bd2b63c8b06             1347 main/binary-amd64/Packages
- 606fda534f53d1713d4932e955e96e0a342d597ae1eb335becfcb24d58970003              829 main/binary-amd64/Packages.gz
+ de3e75b8cd2437ccdfa3e11e7392431505d086b8e40d75dd35ce7fdfa5d36ff5              152 Release
+ 816b3897ced9fdcd593e6c6b36ba0553761f315fbb2df0e86a74e7194b16f0d7             1347 main/binary-amd64/Packages
+ c18382499905e24f1592db19ee58654a370b051b060cb8726e9cb172860478cf              829 main/binary-amd64/Packages.gz
 SHA512:
- 8e7c3270c0f502405dae7268bc66d2b018631fdb147aff0810d79f6699b7f02bd3a703e32d96245f5b8c124a267848e06e454a728ef793b35e5bcef41a8dea55              152 Release
- 65849e6f7a1b4dfd3b57a4c59f2b5cb87a0867a4610eec24500f4d1fcba3ee7e76020c23d26319d2b597d332cb2e4e1f476df8471f7cbcf106da515759f49666             1347 main/binary-amd64/Packages
- 94e79158d5afa25d9dd08f318a9d6a861edd521e2e68a26231d48bb0f6561534bd6b6704387e20880839b6bb1311d993de60794d4fd6efc8cfc7fce9967610af              829 main/binary-amd64/Packages.gz
+ 1b9c136508dd259a28f7e3d9b92f89312e48b423454ac58e69b4ae42c8854555d284534abeab109c696be3cc38ebbee044efe49fc4bb29c79ff6928963233612              152 Release
+ cc67070b61e2640c0434bd6efdc4f596f919954e568c590e1bfeb33aa7f4da9a3d3287876f6fd0ed866d13483e4a9223c60773a7e54f2262df2c23f5849d02fd             1347 main/binary-amd64/Packages
+ 7c117226a8ecd9c3b9d46de8f691538b657b9b733aa3c015484c0f71ff78c28c09b84e3a8690f6cd3794dd67fd20feca511b5fa29c1338f91e9a450a8e32504e              829 main/binary-amd64/Packages.gz
