@@ -1,0 +1,23 @@
+Package: airplay-mirror
+Version: 0.1.0
+Architecture: amd64
+Maintainer: Jocelyn Lemoine <jocelyn.lemoine@laposte.net>
+Installed-Size: 414
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.9.10), libjavascriptcoregtk-4.1-0, libpipewire-0.3-0t64 (>= 0.3.1), libplist-2.0-4 (>= 2.3.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libwebkit2gtk-4.1-0 (>= 2.39.90), libx264-165 (>= 2:0.165.3222+gitb35605ac)
+Filename: pool/main/a/airplay-mirror/airplay-mirror_0.1.0_amd64.deb
+Size: 217052
+MD5sum: d5b69996c9188ab8433902b126aba31d
+SHA1: 1ef45017479b0bc2e60c6b84510ea4f980b811fe
+SHA256: 79e30af2495ca5e3abed1499d39b9fc0ad1dd5ef3b295cb9ac6aab7215f4be99
+Section: net
+Priority: optional
+Homepage: https://github.com/jclnlmn/airplay-mirror
+Description: AirPlay screen-mirroring sender for Linux
+ Mirrors a Linux desktop (Wayland, via xdg-desktop-portal's ScreenCast
+ portal and PipeWire) to AirPlay 1 and AirPlay 2 receivers -- Apple TV,
+ AirPlay 2 smart TVs (tested against a real Samsung TV), and legacy
+ RAOP-only mirroring dongles.
+ .
+ Includes a native device-picker/PIN-entry GUI (airplay-mirror
+ --mirror-ui) built on GTK+WebKit, and a plain CLI for scripted use.
+
