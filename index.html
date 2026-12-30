@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AirPlay Mirror &mdash; apt repository</title>
-<meta name="description" content="APT repository for airplay-mirror, a native, dependency-light AirPlay screen-mirroring sender for Linux.">
+<title>LocalMirror &mdash; apt repository</title>
+<meta name="description" content="APT repository for LocalMirror, a native, dependency-light AirPlay screen-mirroring sender for Linux.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2311141c'/%3E%3Cg fill='none' stroke='%236ee7b7' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4.5' y='6' width='15' height='9.5' rx='1.5'/%3E%3Cpath d='M9.5 19.5h5'/%3E%3C/g%3E%3C/svg%3E">
 <style>
   :root {
@@ -217,7 +217,7 @@
           <path d="M8 9a5.5 5.5 0 0 1 8 0" opacity="0.3"/>
         </svg>
       </div>
-      <h1>AirPlay Mirror</h1>
+      <h1>LocalMirror</h1>
       <p class="tagline">Native, dependency-light AirPlay screen mirroring for Linux. No Python, no GStreamer pipelines, no OBS Studio at runtime.</p>
       <div class="badges">
         <span class="badge accent">● v0.4.0</span>
@@ -231,12 +231,12 @@
       <h2>Install</h2>
       <div class="card code-block">
         <pre id="install-cmd"><span class="c-cmt"># add the signing key and repo</span>
-curl -fsSL https://jclnlmn.github.io/airplay-mirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/airplay-mirror.gpg
-echo <span class="c-var">"deb [signed-by=/usr/share/keyrings/airplay-mirror.gpg] https://jclnlmn.github.io/airplay-mirror-apt stable main"</span> | sudo tee /etc/apt/sources.list.d/airplay-mirror.list
+curl -fsSL https://jclnlmn.github.io/localmirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/localmirror.gpg
+echo <span class="c-var">"deb [signed-by=/usr/share/keyrings/localmirror.gpg] https://jclnlmn.github.io/localmirror-apt stable main"</span> | sudo tee /etc/apt/sources.list.d/localmirror.list
 
 <span class="c-cmt"># install</span>
 sudo apt update
-sudo apt install airplay-mirror</pre>
+sudo apt install localmirror</pre>
         <button class="copy-btn" id="copy-btn" onclick="copyInstall()">Copy</button>
       </div>
     </section>
@@ -257,22 +257,22 @@ sudo apt install airplay-mirror</pre>
       <h2>Already installed?</h2>
       <div class="card version-row">
         <span class="v">latest available: <span class="num">0.4.0</span></span>
-        <a class="btn-ghost" href="https://github.com/jclnlmn/airplay-mirror-apt" target="_blank" rel="noopener">Browse packages &rarr;</a>
+        <a class="btn-ghost" href="https://github.com/jclnlmn/localmirror-apt" target="_blank" rel="noopener">Browse packages &rarr;</a>
       </div>
     </section>
 
     <footer>
       <span>Signed with this repo's own GPG key (<a href="pubkey.asc">pubkey.asc</a>).</span>
-      <a href="https://github.com/jclnlmn/airplay-mirror-apt" target="_blank" rel="noopener">github.com/jclnlmn/airplay-mirror-apt</a>
+      <a href="https://github.com/jclnlmn/localmirror-apt" target="_blank" rel="noopener">github.com/jclnlmn/localmirror-apt</a>
     </footer>
   </div>
 
 <script>
 function copyInstall() {
-  var text = "curl -fsSL https://jclnlmn.github.io/airplay-mirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/airplay-mirror.gpg\n" +
-    "echo \"deb [signed-by=/usr/share/keyrings/airplay-mirror.gpg] https://jclnlmn.github.io/airplay-mirror-apt stable main\" | sudo tee /etc/apt/sources.list.d/airplay-mirror.list\n" +
+  var text = "curl -fsSL https://jclnlmn.github.io/localmirror-apt/pubkey.asc | sudo gpg --dearmor -o /usr/share/keyrings/localmirror.gpg\n" +
+    "echo \"deb [signed-by=/usr/share/keyrings/localmirror.gpg] https://jclnlmn.github.io/localmirror-apt stable main\" | sudo tee /etc/apt/sources.list.d/localmirror.list\n" +
     "sudo apt update\n" +
-    "sudo apt install airplay-mirror";
+    "sudo apt install localmirror";
   navigator.clipboard.writeText(text).then(function () {
     var btn = document.getElementById("copy-btn");
     var original = btn.textContent;
